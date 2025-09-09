@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acortador de URLs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Acortador de URLs</h1>
+  <form action="/api/shorturl" method="POST">
+    <label for="url">Ingresa una URL válida:</label><br>
+    <input type="url" name="url" id="url" placeholder="https://www.ejemplo.com" required>
+    <button type="submit">Acortar</button>
+  </form>
+</body>
+</html>
